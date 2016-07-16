@@ -6,4 +6,4 @@ TEST
 </code>
 
 *E = mc<sup>2</sup>*
-*f_2 = sin x*
+*f<sub>2</sub> = sin x*
