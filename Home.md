@@ -1,9 +1,8 @@
-Welcome to the hello-world wiki!
+## Test
 
+### 설계조건
+* A : $b_f$ = 100
+*
 
-<code>
-TEST
-</code>
+$$ M_{cr} = \frac {f_{cr} I_g  }{ h-y_g } = 3 \;\mathrm{kN \cdot m} $$
 
-*E = mc<sup>2</sup>*
-*f<sub>2</sub> = sin x*
